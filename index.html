@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Đồng Hồ Thông Minh</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <!-- Đồng hồ chính -->
+    <div class="clock-container">
+      <div class="clock">
+        <div class="hand hour-hand"></div>
+        <div class="hand minute-hand"></div>
+        <div class="hand second-hand"></div>
+        <div class="center-dot"></div>
+        <!-- Ngày -->
+        <div class="clock-date date"></div>
+        <!-- Fun Fact -->
+        <div id="fun-fact" class="fun-fact-left">🧠</div>
+        <!-- Đồng hồ số -->
+        <div class="clock-digital digital-clock">00:00:00</div>
+        <!-- Thời tiết -->
+        <div class="clock-weather weather-inside">
+          <div class="weather-row">
+            <img class="weather-icon" src="" alt="icon" />
+            <span class="weather-temp">--°C</span>
+            <span class="weather-desc">--</span>
+          </div>
+          <div class="city">--</div>
+        </div>
+      </div>
+    </div>
+    <!-- Biểu tượng chức năng -->
+<div class="feature-icons">
+  <button onclick="toggleWeatherPopup()">🌤</button>
+  <button onclick="toggleNotesPopup()">📓</button>
+  <button onclick="toggleAlarmsPopup()">⏰</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+<script src="weather.js"></script>
+<script src="notes.js"></script>
+<script src="alarm.js"></script>
+<script src="funfact.js"></script>
+
+</body>
+</html>
